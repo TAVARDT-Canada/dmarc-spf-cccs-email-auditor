@@ -104,4 +104,4 @@ Yes, using the GitHub Action with `strict: "true"`.
 
 Distributed under the MIT License. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
